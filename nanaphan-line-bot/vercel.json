@@ -1,0 +1,4 @@
+{
+  "functions": { "api/*.js": { "maxDuration": 60 } },
+  "crons": [{ "path": "/api/cron-expire", "schedule": "0 20 * * *" }]
+}
